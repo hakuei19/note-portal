@@ -515,6 +515,10 @@ th { background: var(--accent-soft); font-weight: 700; white-space: nowrap; }
 
 /* 実績 */
 .record-box { margin-top: 8px; }
+.pick-articles td:not(.title):not(.kinds) { white-space: nowrap; }
+.pick-articles td.kinds { min-width: 8.5em; }
+.pick-articles td.title { overflow-wrap: anywhere; min-width: 11em; }
+@media (max-width: 600px) { .pick-articles th, .pick-articles td { padding: 6px 6px; font-size: 0.86rem; } }
 
 /* プロフィール */
 .profile { white-space: pre-line; overflow-wrap: anywhere; }
